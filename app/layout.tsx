@@ -35,13 +35,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           crossOrigin="anonymous"
           strategy="afterInteractive"
         />
-        {/* Replace G-PLACEHOLDER with your new GA4 ID for whatsonbot.com */}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-PLACEHOLDER" strategy="afterInteractive" />
+        {/* Replace G-TL86GVLBG6 with your new GA4 ID for whatsonbot.com */}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-TL86GVLBG6" strategy="afterInteractive" />
         <Script id="ga4" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-PLACEHOLDER');
+          gtag('config', 'G-TL86GVLBG6');
         `}</Script>
       </head>
       <body style={{ margin: 0, fontFamily: "system-ui, sans-serif", background: "#09090b", color: "#f4f4f5" }}>
