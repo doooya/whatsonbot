@@ -16,7 +16,7 @@ export default function ReviewsPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`/api/news?search=review&t=${Date.now()}`)
+    fetch(`/api/news?search=ChatGPT+Claude+Gemini&t=${Date.now()}`)
       .then(r => r.json())
       .then(d => { setArticles(d.articles || []); setLoading(false); })
       .catch(() => setLoading(false));

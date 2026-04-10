@@ -16,7 +16,7 @@ export default function GuidesPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`/api/news?search=guide+how+to&t=${Date.now()}`)
+    fetch(`/api/news?search=AI+tools+tutorial+learn&t=${Date.now()}`)
       .then(r => r.json())
       .then(d => { setArticles(d.articles || []); setLoading(false); })
       .catch(() => setLoading(false));

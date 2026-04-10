@@ -16,7 +16,7 @@ export default function ComparePage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`/api/news?search=vs+compare+comparison&t=${Date.now()}`)
+    fetch(`/api/news?search=AI+chatbot+best+2026&t=${Date.now()}`)
       .then(r => r.json())
       .then(d => { setArticles(d.articles || []); setLoading(false); })
       .catch(() => setLoading(false));
